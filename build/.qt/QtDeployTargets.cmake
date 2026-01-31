@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_school_project_hotel_FILE /Users/dakshbeniwal/codemolde/school_project_hotel/build/school_project_hotel)
+set(__QT_DEPLOY_TARGET_school_project_hotel_TYPE EXECUTABLE)

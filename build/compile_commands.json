@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/Users/dakshbeniwal/codemolde/school_project_hotel/build",
+  "command": "/opt/homebrew/opt/gcc/bin/aarch64-apple-darwin24-g++-15 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -isystem /Users/dakshbeniwal/codemolde/school_project_hotel/build/school_project_hotel_autogen/include -isystem /opt/homebrew/lib/QtCore.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -g -std=gnu++20 -arch arm64 -o CMakeFiles/school_project_hotel.dir/school_project_hotel_autogen/mocs_compilation.cpp.o -c /Users/dakshbeniwal/codemolde/school_project_hotel/build/school_project_hotel_autogen/mocs_compilation.cpp",
+  "file": "/Users/dakshbeniwal/codemolde/school_project_hotel/build/school_project_hotel_autogen/mocs_compilation.cpp",
+  "output": "/Users/dakshbeniwal/codemolde/school_project_hotel/build/CMakeFiles/school_project_hotel.dir/school_project_hotel_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/Users/dakshbeniwal/codemolde/school_project_hotel/build",
+  "command": "/opt/homebrew/opt/gcc/bin/aarch64-apple-darwin24-g++-15 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -isystem /Users/dakshbeniwal/codemolde/school_project_hotel/build/school_project_hotel_autogen/include -isystem /opt/homebrew/lib/QtCore.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -g -std=gnu++20 -arch arm64 -fmodules-ts -fmodule-mapper=CMakeFiles/school_project_hotel.dir/main.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/school_project_hotel.dir/main.cpp.o -c /Users/dakshbeniwal/codemolde/school_project_hotel/main.cpp",
+  "file": "/Users/dakshbeniwal/codemolde/school_project_hotel/main.cpp",
+  "output": "/Users/dakshbeniwal/codemolde/school_project_hotel/build/CMakeFiles/school_project_hotel.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/dakshbeniwal/codemolde/school_project_hotel/build",
+  "command": "/opt/homebrew/opt/gcc/bin/aarch64-apple-darwin24-g++-15 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -isystem /Users/dakshbeniwal/codemolde/school_project_hotel/build/school_project_hotel_autogen/include -isystem /opt/homebrew/lib/QtCore.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -g -std=gnu++20 -arch arm64 -fmodules-ts -fmodule-mapper=CMakeFiles/school_project_hotel.dir/MainWindow.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/school_project_hotel.dir/MainWindow.cpp.o -c /Users/dakshbeniwal/codemolde/school_project_hotel/MainWindow.cpp",
+  "file": "/Users/dakshbeniwal/codemolde/school_project_hotel/MainWindow.cpp",
+  "output": "/Users/dakshbeniwal/codemolde/school_project_hotel/build/CMakeFiles/school_project_hotel.dir/MainWindow.cpp.o"
+},
+{
+  "directory": "/Users/dakshbeniwal/codemolde/school_project_hotel/build",
+  "command": "/opt/homebrew/opt/gcc/bin/aarch64-apple-darwin24-g++-15 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -isystem /Users/dakshbeniwal/codemolde/school_project_hotel/build/school_project_hotel_autogen/include -isystem /opt/homebrew/lib/QtCore.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -g -std=gnu++20 -arch arm64 -fmodules-ts -fmodule-mapper=CMakeFiles/school_project_hotel.dir/manager.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/school_project_hotel.dir/manager.cpp.o -c /Users/dakshbeniwal/codemolde/school_project_hotel/manager.cpp",
+  "file": "/Users/dakshbeniwal/codemolde/school_project_hotel/manager.cpp",
+  "output": "/Users/dakshbeniwal/codemolde/school_project_hotel/build/CMakeFiles/school_project_hotel.dir/manager.cpp.o"
+},
+{
+  "directory": "/Users/dakshbeniwal/codemolde/school_project_hotel/build",
+  "command": "/opt/homebrew/opt/gcc/bin/aarch64-apple-darwin24-g++-15 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -isystem /Users/dakshbeniwal/codemolde/school_project_hotel/build/school_project_hotel_autogen/include -isystem /opt/homebrew/lib/QtCore.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -g -std=gnu++20 -arch arm64 -fmodules-ts -fmodule-mapper=CMakeFiles/school_project_hotel.dir/BookingDialog.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/school_project_hotel.dir/BookingDialog.cpp.o -c /Users/dakshbeniwal/codemolde/school_project_hotel/BookingDialog.cpp",
+  "file": "/Users/dakshbeniwal/codemolde/school_project_hotel/BookingDialog.cpp",
+  "output": "/Users/dakshbeniwal/codemolde/school_project_hotel/build/CMakeFiles/school_project_hotel.dir/BookingDialog.cpp.o"
+}
+]

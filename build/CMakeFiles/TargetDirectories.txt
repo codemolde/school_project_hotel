@@ -1,0 +1,5 @@
+/Users/dakshbeniwal/codemolde/school_project_hotel/build/CMakeFiles/school_project_hotel.dir
+/Users/dakshbeniwal/codemolde/school_project_hotel/build/CMakeFiles/edit_cache.dir
+/Users/dakshbeniwal/codemolde/school_project_hotel/build/CMakeFiles/rebuild_cache.dir
+/Users/dakshbeniwal/codemolde/school_project_hotel/build/CMakeFiles/school_project_hotel_autogen_timestamp_deps.dir
+/Users/dakshbeniwal/codemolde/school_project_hotel/build/CMakeFiles/school_project_hotel_autogen.dir

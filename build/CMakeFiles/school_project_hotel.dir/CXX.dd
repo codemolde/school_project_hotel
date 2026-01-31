@@ -1,0 +1,7 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/school_project_hotel.dir/main.cpp.o: dyndep
+
+build CMakeFiles/school_project_hotel.dir/MainWindow.cpp.o: dyndep
+
+build CMakeFiles/school_project_hotel.dir/manager.cpp.o: dyndep
+
