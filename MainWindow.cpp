@@ -70,7 +70,7 @@ void MainWindow::refreshTable() {
 
         QTableWidgetItem *numberItem = new QTableWidgetItem(QString::number(room.number));
         QTableWidgetItem *typeItem = new QTableWidgetItem(room.type);
-        QTableWidgetItem *priceItem = new QTableWidgetItem(QString("$%1").arg(room.price, 0, 'f', 2));
+        QTableWidgetItem *priceItem = new QTableWidgetItem(QString("₹%1").arg(room.price, 0, 'f', 2));
         QTableWidgetItem *statusItem = new QTableWidgetItem(room.booked ? "Booked" : "Available");
 
         numberItem->setTextAlignment(Qt::AlignCenter);
@@ -150,7 +150,7 @@ void MainWindow::onViewDetails() {
     QString details = QString(
         "Room Number: %1\n"
         "Room Type: %2\n"
-        "Price per Night: $%3\n"
+        "Price per Night: ₹%3\n"
         "Status: %4\n"
     ).arg(room.number)
      .arg(room.type)

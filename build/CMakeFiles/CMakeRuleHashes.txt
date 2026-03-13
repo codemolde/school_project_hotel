@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+43f2589b6bb4ca8d76b9fefd636cb313 CMakeFiles/school_project_hotel_autogen
+bc4f58beb322c08c6790e31c7ce759cd school_project_hotel_autogen/timestamp

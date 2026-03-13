@@ -9,14 +9,14 @@ QString HotelManager::dataFilePath() {
 
 void HotelManager::generateDefaultRooms() {
     rooms.clear();
-    rooms.append({101, "Single", 50.0, false, "", "", ""});
-    rooms.append({102, "Single", 50.0, false, "", "", ""});
-    rooms.append({201, "Double", 80.0, false, "", "", ""});
-    rooms.append({202, "Double", 80.0, false, "", "", ""});
-    rooms.append({301, "Double", 85.0, false, "", "", ""});
-    rooms.append({302, "Deluxe", 120.0, false, "", "", ""});
-    rooms.append({401, "Deluxe", 120.0, false, "", "", ""});
-    rooms.append({402, "Deluxe", 150.0, false, "", "", ""});
+    rooms.append({101, "Single", 2000.0, false, "", "", ""});
+    rooms.append({102, "Single", 2000.0, false, "", "", ""});
+    rooms.append({201, "Double", 4000.0, false, "", "", ""});
+    rooms.append({202, "Double", 4000.0, false, "", "", ""});
+    rooms.append({301, "Double", 4500.0, false, "", "", ""});
+    rooms.append({302, "Deluxe", 6500.0, false, "", "", ""});
+    rooms.append({401, "Deluxe", 6500.0, false, "", "", ""});
+    rooms.append({402, "Deluxe (With Balcony)", 8000.0, false, "", "", ""});
 }
 
 void HotelManager::loadRooms() {
